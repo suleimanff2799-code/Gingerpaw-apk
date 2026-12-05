@@ -1,0 +1,11 @@
+# Test checklist (not yet run — please tick on a real phone)
+- [ ] Build passes in GitHub Actions
+- [ ] Wake Ginger → overlay permission screen → grant → cat appears
+- [ ] Open WhatsApp/Chrome/TikTok → cat still visible
+- [ ] Drag around; stays inside screen; position remembered after stop/start
+- [ ] Tap head / body / paws; double-tap; 4 quick taps (excited); long-press menu; flick (runs)
+- [ ] Leave alone 2–3 min: sits, looks, grooms, walks, plays, eventually naps
+- [ ] Lock phone, unlock: animation resumes (no ticking while locked)
+- [ ] Notification "Hide"/"Show"/"Stop"; Let Ginger rest from app; re-activate
+- [ ] Sounds off by default; toggle in Settings / menu
+- [ ] Size/speed/frequency/auto-move/auto-sleep/reset position in Settings
